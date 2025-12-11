@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bendist Transport - Euro Truck Simulator 2 VTC</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Firemní barvy: Černá (#000000), Svítivě zelená (#39FF14), Bílá (#FFFFFF) */
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #333333; /* Tmavě šedé pozadí */
+            color: #ffffff; /* Světlý text */
+            line-height: 1.6;
+        }
+        
+        /* === HLAVIČKA A NAVIGACE === */
+        header {
+            background: #222222; /* Tmavé pozadí pro head/nav */
+            padding: 20px 0 0 0;
+            text-align: center;
+            border-bottom: 3px solid #39FF14; /* Zelený proužek pod hlavičkou */
+        }
+        
+        .header-content {
+            max-width: 900px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0 20px;
+        }
+
+        .header-text {
+            text-align: left;
+            margin-left: 20px;
+        }
+        
+        header h1 {
+            color: #39FF14; /* Zelený název firmy */
+            margin: 0 0 5px 0;
+            font-size: 2.2em;
+        }
+        header p {
+            color: #ccc;
+            margin: 0;
+            font-size: 1.1em;
+        }
+        
+        /* Styl pro firemní logo */
+        .header-content img {
+            height: 90px;
+            width: 90px;
+            border-radius: 5px;
+            object-fit: cover;
+            border: 2px solid #39FF14;
+        }
+
+        nav {
+            background: #000000; /* Černé pozadí pro nav */
+            padding: 10px 0;
+            margin-top: 20px;
+        }
+        
+        .nav-links {
+            max-width: 1000px;
+            margin: auto;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+        
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 5px 10px;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #39FF14; /* Zelená při najetí */
+        }
+        
+        /* === SEKCE === */
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+        
+        section {
+            background-color: #2e2e2e; /* Pozadí sekce, světlejší než body */
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        h2 {
+            color: #39FF14;
+            border-bottom: 2px solid #39FF14;
+            padding-bottom: 5px;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        h3 {
+            color: #ffffff;
+            font-size: 1.2em;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+
+        /* === FIREMNÍ BARVY STYL === */
+        .color-palette {
+            display: flex;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .color-item {
+            text-align: center;
+        }
+        
+        .color-box {
+            width: 80px;
+            height: 80px;
+            border-radius: 4px;
+            margin-bottom: 5px;
+            border: 1px solid #555;
+        }
+        
+        .color-code {
+            font-weight: bold;
+            color: #ccc;
+        }
+        
+        .black { background-color: #000000; }
+        .green { background-color: #39FF14; }
+        .white { background-color: #FFFFFF; }
+
+        /* === VEDENÍ A KONTAKT STYL === */
+        .management-contact {
+            display: flex;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        .management-contact > div {
+            width: 48%;
+        }
+
+        .manager-list li {
+            list-style: none;
+            margin-bottom: 15px;
+            background: #444;
+            padding: 8px;
+            border-radius: 4px;
+        }
+        
+        .manager-list li strong {
+            color: #39FF14;
+            display: block;
+        }
+        .manager-list small {
+            display: block;
+            margin-top: 5px;
+        }
+        
+        .contact-detail {
+            margin-bottom: 10px;
+        }
+        
+        .contact-detail a {
+            color: #39FF14;
+            text-decoration: none;
+        }
+        .contact-detail a:hover {
+            text-decoration: underline;
+        }
+        
+        /* === PATIČKA === */
+        footer {
+            background: #000000;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px 10px;
+            margin-top: 40px;
+            border-top: 3px solid #39FF14;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-content">
+        <img src="Bendis.jpg" alt="Logo firmy Bendist Transport" />
+        <div class="header-text">
+            <h1>Bendist Transport</h1>
+            <p>Vaše cesta začíná u nás. Přeprava nákladů napříč celou Evropou!</p>
+        </div>
+    </div>
+    
+    <nav>
+        <div class="nav-links">
+            <a href="#o-nas">O nás</a>
+            <a href="#pravidla">Pravidla</a>
+            <a href="#odmeny">Odměny</a>
+            <a href="#barvy">Firemní barvy</a>
+            <a href="#vedeni">Vedení firmy</a>
+            <a href="#kontakt">Kontakt</a>
+        </div>
+    </nav>
+</header>
+
+<div class="container">
+
+    <section id="o-nas">
+        <h2>🧭 O nás</h2>
+        <p>Vítejte u **Bendist Transport**, virtuální přepravní společnosti založené pro komunitu her **Euro Truck Simulator 2 (ETS2)** a **American Truck Simulator (ATS)**. Jsme tým nadšených řidičů, kteří si zakládají na spolehlivosti, efektivitě a férové hře.</p>
+        <p>Jako majitel **BendisCZE** se věnuji správě, plánování tras a udržování přátelské atmosféry. Naší vizí je vytvořit VTC, kde je radost se připojit a kde si každý najde své místo za volantem.</p>
+        
+        <h3>Chci se přidat!</h3>
+        <p>Jsme virtuální firma, která jezdí ETS 2 a ATS. **Rádi bychom vás viděli mezi námi!**</p>
+        <p>Pro přihlášení navštivte naši sekci **Kontakt** a vyplňte přihlášku v Google Formuláři.</p>
+    </section>
+
+    <section id="pravidla">
+        <h2>📜 Pravidla a Fungování</h2>
+        <p>Pro udržení vysoké úrovně profesionality a zábavy, dodržujeme několik základních pravidel:</p>
+        <ul>
+            <li>**Aktivita:** Vyžadujeme minimální měsíční nájezd **5 000 km** (pro udržení aktivity).</li>
+            <li>**Chování:** Dodržování silničních pravidel (zákaz rychlé jízdy, bezpečný odstup) a slušné chování na TruckersMP.</li>
+            <li>**Evidence:** Všechny jízdy se logují přes náš Trucksbook profil.</li>
+            <li>**Komunikace:** Aktivní Discord je nutností pro společné konvoje a komunikaci s vedením.</li>
+        </ul>
+        <p>Kompletní a aktuální pravidla naleznete v popisu na našem Discord serveru.</p>
+    </section>
+
+    <section id="odmeny">
+        <h2>⭐ Odměny za věrnost</h2>
+        <p>Vážíme si každého člena. Proto za věrnost, aktivitu a plnění podmínek poskytujeme dva typy firemních odměn:</p>
+        
+        <h3>🎁 1. Velká odměna (Mapová DLC)</h3>
+        <p>Odměna se týká vybraných mapových rozšíření (DLC) pro ETS2/ATS a je určena nejaktivnějším a nejdéle sloužícím řidičům.</p>
+        <ul>
+            <li>Odježděná nástupní doba **2 měsíce**.</li>
+            <li>Naježděno přes **45 000 km**.</li>
+            <li>**Účast na firemních konvojích**.</li>
+            <li>**Bonus pro rychlé:** Pro prvního, kdo najede **10 000 km**, je připravena odměna ve výši **125 Kč**!</li>
+        </ul>
+
+        <h3>📦 2. Malá odměna (Kosmetická DLC)</h3>
+        <p>Tato odměna se vztahuje na balíčky firemních skinů, vleky a náladová DLC (např. kabinové doplňky).</p>
+        <ul>
+            <li>**Aktivita na Discordu** a spolupráce s ostatními kolegy v ETS2 MP nebo ETS2 MP Pro-mods.</li>
+            <li>**Účast na firemních konvojích**.</li>
+        </ul>
+
+        <p>**DŮLEŽITÉ:** Obě odměny jsou podmíněny **dodržováním všech ostatních pravidel firmy**.</p>
+        <div style="background-color: #444; padding: 15px; border-radius: 6px; margin-top: 20px;">
+            <p style="margin: 0; color: #39FF14;">Zaměstnancům je v případě dotazů, potřeby pomoci či připomínek k dispozici vedení firmy.</p>
+        </div>
+    </section>
+
+    <section id="barvy">
+        <h2>🎨 Firemní barvy a design</h2>
+        <p>Náš firemní design je postaven na silném kontrastu černé, bílé a výrazné zelené, který symbolizuje profesionalitu a viditelnost na silnici.</p>
+        
+        <div style="text-align: center; margin: 20px 0;">
+            <img src="tahač.webp" alt="Firemní tahač Bendist Transport v černo-bílo-zeleném skinu" style="max-width: 100%; height: auto; border-radius: 8px; border: 3px solid #39FF14;">
+        </div>
+
+        <div class="color-palette">
+            <div class="color-item">
+                <div class="color-box black"></div>
+                <div class="color-code">#000000 (Černá)</div>
+            </div>
+            <div class="color-item">
+                <div class="color-box green"></div>
+                <div class="color-code">#39FF14 (Zelená)</div>
+            </div>
+            <div class="color-item">
+                <div class="color-box white"></div>
+                <div class="color-code">#FFFFFF (Bílá)</div>
+            </div>
+        </div>
+    </section>
+
+    <div class="management-contact">
+        <section id="vedeni" style="width: 50%;">
+            <h2>👑 Vedení firmy</h2>
+            <p>Zde jsou klíčové osoby zodpovědné za chod Bendist Transport. Pro dotazy nás kontaktujte na Steamu nebo Discordu:</p>
+            
+            <ul class="manager-list">
+                <li>
+                    <strong>Majitel:</strong> BendisCZE <br>
+                    <small>
+                        <a href="https://steamcommunity.com/id/BendisCZE/" target="_blank" style="color: #39FF14;">Steam</a> | 
+                        <span style="color: #ccc;">Discord: bendis_cz</span>
+                    </small>
+                </li>
+                <li>
+                    <strong>Ředitel:</strong> turbo 27 <br>
+                    <small>
+                        <a href="https://steamcommunity.com/id/stadtrodska1481/" target="_blank" style="color: #39FF14;">Steam</a> | 
+                        <span style="color: #ccc;">Discord: turbo9276</span>
+                    </small>
+                </li>
+                <li>
+                    <strong>Zástupce:</strong> AndyShadow <br>
+                    <small>
+                        <a href="https://steamcommunity.com/profiles/76561199078710882/" target="_blank" style="color: #39FF14;">Steam</a> | 
+                        <span style="color: #ccc;">Discord: mrandys</span>
+                    </small>
+                </li>
+                <li>
+                    <strong>Konvojář:</strong> ZornixoSK <br>
+                    <small>
+                        <a href="https://steamcommunity.com/id/Zornixo/" target="_blank" style="color: #39FF14;">Steam</a> | 
+                        <span style="color: #ccc;">Discord: zornixo</span>
+                    </small>
+                </li>
+            </ul>
+        </section>
+
+        <section id="kontakt" style="width: 50%;">
+            <h2>📞 Kontakt</h2>
+            <p>Neváhejte nás kontaktovat s dotazy ohledně náboru, pravidel nebo spolupráce.</p>
+            
+            <div class="contact-detail">
+                <strong>🔥 Přihláška:</strong> <a href="https://docs.google.com/forms/d/1kOF7JWVfs2nIGHWRJXumzBPpFTEB_3uq2F9EAhLOE7Y/viewform?edit_requested=true" target="_blank">Vyplnit Google Formulář</a>
+            </div>
+
+            <div class="contact-detail">
+                <strong>Email na správce webu:</strong> <a href="mailto:andyshadow99@outlook.cz">andyshadow99@outlook.cz</a> (Zástupce AndyShadow)
+            </div>
+            <div class="contact-detail">
+                <strong>Trucksbook:</strong> <a href="https://trucksbook.eu/company/143165" target="_blank">Profil firmy</a>
+            </div>
+            <div class="contact-detail">
+                <strong>Instagram:</strong> <a href="https://www.instagram.com/comtrans21" target="_blank">@comtrans21</a>
+            </div>
+            <div class="contact-detail">
+                <strong>TikTok:</strong> <a href="https://www.tiktok.com/@compass_transport_" target="_blank">@compass_transport_</a>
+            </div>
+        </section>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2025 Bendist Transport VTC | Všechna práva vyhrazena.</p>
+</footer>
+
+</body>
+</html>
